@@ -1,0 +1,10 @@
+langchain[openai]
+qdrant-client
+langchain-qdrant
+pypdf
+python-dotenv
+langchain_text_splitters
+langchain_community
+ddgs
+beautifulsoup4
+requests
